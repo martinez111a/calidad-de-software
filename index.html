@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JM-Quality Systems — Calidad de Software</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+<div id="wrapper">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="dot"></div>
+      <h1>JM <span>Quality Systems</span></h1>
+    </div>
+
+    <nav class="side-menu">
+      <a href="#intro" class="active">📘 Calidad</a>
+      <a href="#normas">📚 Normas</a>
+      <a href="#modelos">📑 Modelos</a>
+      <a href="#estandares">🧭 Estándares</a>
+      <a href="#codigo">💻 Código</a>
+      <a href="#pruebas">🧪 Pruebas</a>
+      <a href="#evaluacion">📈 Evaluación</a>
+      <a href="#conclusiones">💡 Conclusiones</a>
+      <a href="#referencias">📖 Referencias</a>
+    </nav>
+
+    <div class="footer-side">
+      JM Quality Systems · Proyecto educativo · 2025
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>👋 Bienvenido, soy <span>Juan Felipe Martínez</span></h1>
+        <p>Proyecto ACA — <strong>Calidad de Software</strong></p>
+        <p class="hero-desc">Este proyecto presenta un enfoque integral para evaluar la calidad del software educativo
+        aplicando modelos, métricas y normas internacionales.</p>
+      </div>
+    </section>
+
+    <!-- Introducción -->
+    <section id="intro" class="card">
+      <h2>¿Qué es la calidad de software?</h2>
+      <p>La calidad de software es el nivel en que un sistema cumple los requisitos funcionales y no funcionales definidos, asegurando la satisfacción del usuario final. Incluye dimensiones como la fiabilidad, eficiencia, mantenibilidad y seguridad.</p>
+      <p>De acuerdo con la <strong>ISO/IEC 25010</strong>, estas características pueden medirse mediante indicadores objetivos y métricas cuantitativas.</p>
+      <p><em>Ejemplo:</em> En un sistema de gestión académica, la calidad se puede evaluar observando la velocidad de carga, la precisión de los cálculos de notas y la facilidad de uso por parte de los docentes.</p>
+    </section>
+
+    <!-- Normas -->
+    <section id="normas" class="card">
+      <h2>Normas internacionales</h2>
+      <ul>
+        <li><strong>ISO/IEC 25010:</strong> Modelo estándar para la evaluación de la calidad del producto.</li>
+        <li><strong>IEEE 829:</strong> Define la estructura y documentación de las pruebas.</li>
+        <li><strong>ISO/IEC 9126:</strong> Base histórica del modelo de calidad moderno.</li>
+      </ul>
+      <p><em>Ejemplo:</em> Aplicar ISO 25010 a una app educativa permite evaluar métricas de usabilidad, seguridad y rendimiento.</p>
+    </section>
+
+    <!-- Modelos -->
+    <section id="modelos" class="card">
+      <h2>Modelos de calidad</h2>
+      <ul>
+        <li><strong>CMMI:</strong> Modelo que mide la madurez de los procesos de desarrollo.</li>
+        <li><strong>McCall:</strong> Clasifica factores de calidad como operación, revisión y transición.</li>
+        <li><strong>FURPS:</strong> Considera funcionalidad, usabilidad, fiabilidad, rendimiento y soporte.</li>
+      </ul>
+      <p><em>Ejemplo:</em> Una plataforma de cursos puede ser evaluada según CMMI para mejorar sus procesos internos de soporte técnico y mantenimiento.</p>
+    </section>
+
+    <!-- Código -->
+    <section id="codigo" class="card">
+      <h2>Buenas prácticas de programación</h2>
+      <p>El desarrollo de software de calidad se basa en principios como:</p>
+      <ul>
+        <li>Aplicar los principios SOLID para mejorar la mantenibilidad.</li>
+        <li>Usar control de versiones (Git) y revisión de código colaborativa.</li>
+        <li>Documentar funciones y procesos para facilitar la comprensión del sistema.</li>
+      </ul>
+      <pre><code>// Ejemplo: cálculo promedio de métricas
+function promedio(valores) {
+  return valores.reduce((a, b) => a + b, 0) / valores.length;
+}
+console.log(promedio([90, 85, 80])); // Resultado: 85
+</code></pre>
+    </section>
+
+    <!-- Pruebas -->
+    <section id="pruebas" class="card">
+      <h2>Pruebas de software</h2>
+      <ul>
+        <li><strong>Unitarias:</strong> Verifican el correcto funcionamiento de componentes aislados.</li>
+        <li><strong>Integración:</strong> Comprueban la comunicación entre módulos.</li>
+        <li><strong>Aceptación:</strong> Validan el sistema completo frente a requisitos del cliente.</li>
+      </ul>
+      <p>En entornos educativos, las pruebas aseguran que los sistemas soporten múltiples usuarios sin fallos.</p>
+    </section>
+
+    <!-- Evaluación -->
+    <section id="evaluacion" class="card evaluacion">
+      <h2>📊 Evaluación cuantitativa (0–5)</h2>
+      <p>Introduce métricas entre 0 y 100. Si alguna supera el valor máximo, se ajustará automáticamente.</p>
+
+      <div class="metric-grid">
+        <div class="metric-box"><h3>⚙️ Funcionalidad</h3><input id="m_func" type="number" min="0" max="100" value="85"></div>
+        <div class="metric-box"><h3>🧩 Fiabilidad</h3><input id="m_fiab" type="number" min="0" max="100" value="80"></div>
+        <div class="metric-box"><h3>🎯 Usabilidad</h3><input id="m_usab" type="number" min="0" max="100" value="88"></div>
+        <div class="metric-box"><h3>🔐 Seguridad</h3><input id="m_seg" type="number" min="0" max="100" value="70"></div>
+        <div class="metric-box"><h3>🔧 Mantenibilidad</h3><input id="m_man" type="number" min="0" max="100" value="82"></div>
+        <div class="metric-box"><h3>🚀 Portabilidad</h3><input id="m_port" type="number" min="0" max="100" value="75"></div>
+      </div>
+
+      <button id="calcBtn" class="btn">Calcular puntuación</button>
+      <div class="result-box">
+        <div id="score5" class="score-big">—</div>
+        <div id="scoreText" class="score-sub">Introduce valores y pulsa calcular.</div>
+      </div>
+    </section>
+
+    <!-- Conclusiones -->
+    <section id="conclusiones" class="card">
+      <h2>Conclusiones</h2>
+      <p>La calidad de software es un proceso constante que requiere planificación, pruebas y mejora continua. 
+      Aplicar normas ISO permite medir objetivamente el rendimiento y asegurar un desarrollo sostenible y eficiente.</p>
+    </section>
+
+    <!-- Referencias -->
+    <section id="referencias" class="card">
+      <h2>Referencias</h2>
+      <ul>
+        <li>ISO/IEC 25010:2011 — Systems and Software Quality Models.</li>
+        <li>IEEE 730 — Standard for Software Quality Assurance Plans.</li>
+        <li>Humphrey, W. S. (1989). Managing the Software Process. Addison-Wesley.</li>
+        <li>Forsgren, N., Storey, M.-A. (2021). The SPACE of Developer Productivity.</li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
+
